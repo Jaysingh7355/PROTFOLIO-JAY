@@ -1,12 +1,6 @@
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/Components/navbar";
-
-const inter = Inter({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-});
 
 export const metadata: Metadata = {
   title: "Jay Singh | Full Stack Java Developer",
@@ -29,7 +23,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="bg-neutral-100 dark:bg-neutral-900">
-      <body className={`${inter.className} antialiased`}>
+      <body className="antialiased">
         <Navbar />
         {children}
       </body>
