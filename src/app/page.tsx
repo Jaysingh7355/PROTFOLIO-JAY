@@ -51,7 +51,7 @@ export default function Home() {
         <div className="hero-art" aria-label="Java full stack development illustration" role="img">
           <div className="art-grid" />
           <div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" />
-          <div className="code-card"><span className="code-window"><i /><i /><i /></span><span className="code-line muted">// building for people</span><span className="code-line"><b>const</b> developer = &#123;</span><span className="code-line indent">focus: <em>&quot;full stack&quot;</em>,</span><span className="code-line indent">craft: <em>&quot;Java + web&quot;</em></span><span className="code-line">&#125;;</span><span className="code-cursor" /></div>
+          <div className="code-card"><span className="code-window"><i /><i /><i /></span><span className="code-line muted">{"// building for people"}</span><span className="code-line"><b>const</b> developer = &#123;</span><span className="code-line indent">focus: <em>&quot;full stack&quot;</em>,</span><span className="code-line indent">craft: <em>&quot;Java + web&quot;</em></span><span className="code-line">&#125;;</span><span className="code-cursor" /></div>
           <span className="art-label">J.S / 2026</span><span className="art-cross cross-a">+</span><span className="art-cross cross-b">+</span>
         </div>
         <a href="#about" className="scroll-cue"><span /> SCROLL TO EXPLORE</a>
