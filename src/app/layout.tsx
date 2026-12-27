@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono, Inter } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/Components/navbar";
 
@@ -9,22 +9,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Jay Singh | Portfolio",
-  description: "Full-stack developer specializing in MERN stack and Next.js",
-  keywords: ["Next.js", "React", "Portfolio", "MERN"],
+  title: "Jay Singh | Full Stack Java Developer",
+  description: "Jay Singh is a full stack Java developer with 2+ years of experience building web applications with Java, Spring Boot, React, and Next.js.",
+  keywords: ["Jay Singh", "Java Developer", "Full Stack Developer", "Spring Boot", "React", "Next.js"],
   authors: [{ name: "Jay Singh" }],
   openGraph: {
-    title: "Jay Singh | Portfolio",
-    description: "Full-stack developer specializing in MERN stack and Next.js",
-    url: "https://yourdomain.com",
+    title: "Jay Singh | Full Stack Java Developer",
+    description: "Full stack Java developer building web applications with Spring Boot, React, and Next.js.",
     siteName: "Jay Singh Portfolio",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-      },
-    ],
     locale: "en_US",
     type: "website",
   },
