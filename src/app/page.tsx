@@ -1,7 +1,7 @@
 const skills = [
+  { title: "Backend & APIs", items: ["Java", "Spring Boot", "Spring MVC", "REST APIs", "GraphQL", "Reactive Programming"] },
   { title: "Frontend", items: ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML & CSS", "Material UI"] },
-  { title: "Backend", items: ["Java", "Spring Boot", "Spring MVC", "Reactive Programming", "REST APIs", "GraphQL"] },
-  { title: "Cloud, data & tools", items: ["AWS S3", "PostgreSQL", "MongoDB", "Redis", "Git & GitHub", "Jira"] },
+  { title: "Data & tools", items: ["PostgreSQL", "MongoDB", "Redis", "AWS S3", "Git & GitHub", "Jira"] },
 ];
 
 const projects = [
@@ -27,8 +27,8 @@ const projects = [
     number: "03",
     name: "Sri Shuddhi",
     type: "Website",
-    description: "A live website project. Visit the site to explore its pages and experience.",
-    stack: [],
+    description: "A live GitHub-hosted website built with Next.js, Firebase, and a JavaScript backend, with Razorpay integration.",
+    stack: ["Next.js", "Firebase", "JavaScript", "Razorpay"],
     href: "https://www.srishuddhi.co.in/",
     linkLabel: "Visit live site",
   },
@@ -40,8 +40,8 @@ export default function Home() {
       <section className="hero section-wrap" id="home">
         <div className="hero-copy">
           <p className="eyebrow"><span className="status-dot" /> HYDERABAD, INDIA <span className="eyebrow-divider">/</span> OPEN TO OPPORTUNITIES</p>
-          <h1>Building useful<br /><span>things for the web.</span></h1>
-          <p className="hero-summary">I&apos;m Jay Singh, a full stack Java developer working across thoughtful interfaces and reliable backend services.</p>
+          <h1>Full-stack Java<br /><span>developer.</span></h1>
+          <p className="hero-summary">I&apos;m Jay Singh. I build dependable backend services and full-stack products with Java, Spring Boot, and modern web technologies.</p>
           <div className="hero-actions">
             <a className="button button-dark" href="#projects">Explore my work <span aria-hidden="true">↘</span></a>
             <a className="text-link" href="mailto:jaysingh7355@gmail.com">Let&apos;s talk <span aria-hidden="true">↗</span></a>
@@ -51,7 +51,7 @@ export default function Home() {
         <div className="hero-art" aria-label="Java full stack development illustration" role="img">
           <div className="art-grid" />
           <div className="art-orbit orbit-one" /><div className="art-orbit orbit-two" />
-          <div className="code-card"><span className="code-window"><i /><i /><i /></span><span className="code-line muted">{"// building for people"}</span><span className="code-line"><b>const</b> developer = &#123;</span><span className="code-line indent">focus: <em>&quot;full stack&quot;</em>,</span><span className="code-line indent">craft: <em>&quot;Java + web&quot;</em></span><span className="code-line">&#125;;</span><span className="code-cursor" /></div>
+          <div className="code-card"><span className="code-window"><i /><i /><i /></span><span className="code-line muted">{"// building reliable systems"}</span><span className="code-line"><b>public class</b> Developer &#123;</span><span className="code-line indent">String stack = <em>&quot;Java&quot;</em>;</span><span className="code-line indent">String framework = <em>&quot;Spring Boot&quot;</em>;</span><span className="code-line">&#125;</span><span className="code-cursor" /></div>
           <span className="art-label">J.S / 2026</span><span className="art-cross cross-a">+</span><span className="art-cross cross-b">+</span>
         </div>
         <a href="#about" className="scroll-cue"><span /> SCROLL TO EXPLORE</a>
@@ -59,7 +59,7 @@ export default function Home() {
 
       <section className="about section-wrap section-block" id="about">
         <div className="section-kicker"><span>01</span> / ABOUT</div>
-        <div className="about-content"><h2>Frontend instincts.<br /><span>Backend thinking.</span></h2><div className="about-copy"><p>I&apos;m a full stack developer with 2+ years of experience building and maintaining web applications. My work spans React and Next.js interfaces, Java and Spring Boot services, and the APIs that connect them.</p><p>I&apos;ve worked on billing and payment integrations, GraphQL workflows, and product experiences where clarity and reliability matter. I enjoy collaborating closely with a team and carrying a feature from its first screen through to the backend.</p><div className="about-note"><span className="note-mark">✳</span><span>Currently based in Hyderabad, India.<br />Available for new opportunities.</span></div></div></div>
+        <div className="about-content"><h2>Thoughtful interfaces.<br /><span>Reliable backend.</span></h2><div className="about-copy"><p>I&apos;m a full stack developer with 2+ years of experience building and maintaining web applications. My work spans React and Next.js interfaces, Java and Spring Boot services, and the APIs that connect them.</p><p>I&apos;ve worked on billing and payment integrations, GraphQL workflows, and product experiences where clarity and reliability matter. I enjoy collaborating closely with a team and carrying a feature from its first screen through to the backend.</p><div className="about-note"><span className="note-mark">✳</span><span>Currently based in Hyderabad, India.<br />Available for new opportunities.</span></div></div></div>
       </section>
 
       <section className="experience section-wrap section-block" id="experience">
